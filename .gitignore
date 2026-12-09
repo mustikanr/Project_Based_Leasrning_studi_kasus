@@ -9,3 +9,7 @@ coding/output/*.csv.gz
 .DS_Store
 .ipynb_checkpoints/
 __pycache__/
+
+# Hasil penyatuan ulang dataset (dibuat oleh siapkan_dataset.py, ukuran besar)
+Retailrocket recommender system dataset/item_properties_part*.csv
+data_terkompres/*.tmp
