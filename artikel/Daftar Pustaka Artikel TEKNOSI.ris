@@ -1,0 +1,276 @@
+TY  - JOUR
+AU  - Aprian, F.
+AU  - Manaf, K.
+AU  - Zulfikar, W. B.
+AU  - Fuadi, R. S.
+TI  - A weighted hybrid filtering approach for cold-start and diversity evaluation in culinary recommender systems
+JO  - Jurnal Teknik Informatika
+VL  - 19
+IS  - 2
+SP  - 235
+EP  - 247
+PY  - 2026
+DO  - 10.15408/jti.v19i2.51692
+ER  - 
+
+TY  - JOUR
+AU  - Feng, J.
+AU  - Wang, K.
+AU  - Miao, Q.
+AU  - Xi, Y.
+AU  - Xia, Z.
+TI  - Personalized recommendation with hybrid feedback by refining implicit data
+JO  - Expert Syst. Appl.
+VL  - 232
+SP  - 120855
+PY  - 2023
+DO  - 10.1016/j.eswa.2023.120855
+ER  - 
+
+TY  - JOUR
+AU  - Romero II, V. M.
+AU  - Santiago, B. D.
+AU  - Nuevo, J. M. Z.
+TI  - A hybrid recommendation scheme for delay-tolerant networks: The case of digital marketplaces
+JO  - Array
+PY  - 2023
+DO  - 10.1016/j.array.2023.100299
+ER  - 
+
+TY  - JOUR
+AU  - Ji, Y.
+AU  - Sun, A.
+AU  - Zhang, J.
+AU  - Li, C.
+TI  - A critical study on data leakage in recommender system offline evaluation
+JO  - ACM Trans. Inf. Syst.
+VL  - 41
+IS  - 3
+SP  - 75
+PY  - 2023
+DO  - 10.1145/3569930
+ER  - 
+
+TY  - COMP
+AU  - Mustika, N. R.
+TI  - Project_Based_Leasrning_studi_kasus
+T2  - GitHub repository
+UR  - https://github.com/mustikanr/Project_Based_Leasrning_studi_kasus
+ER  - 
+
+TY  - JOUR
+AU  - Walek, B.
+AU  - Fajmon, P.
+TI  - A hybrid recommender system for an online store using a fuzzy expert system
+JO  - Expert Syst. Appl.
+PY  - 2023
+DO  - 10.1016/j.eswa.2022.118565
+ER  - 
+
+TY  - JOUR
+AU  - Rizki, M.
+AU  - Rianto, R.
+TI  - Sistem rekomendasi hybrid menggunakan metode switching
+JO  - JuTISI
+VL  - 10
+IS  - 2
+SP  - 149
+EP  - 160
+PY  - 2024
+DO  - 10.28932/jutisi.v10i2.6220
+ER  - 
+
+TY  - JOUR
+AU  - Fitriyeh, F.
+AU  - Haqqi, N.
+AU  - Choiriyah, L. M.
+AU  - Ifada, N.
+TI  - Dampak pembobotan pada metode hybrid user-based dan item-based untuk sistem rekomendasi film
+JO  - CoSciTech
+VL  - 5
+IS  - 3
+PY  - 2024
+DO  - 10.37859/coscitech.v5i3.7637
+ER  - 
+
+TY  - JOUR
+AU  - Yuan, H.
+AU  - Hernandez, A. A.
+TI  - User cold start problem in recommendation systems: A systematic review
+JO  - IEEE Access
+VL  - 11
+SP  - 136958
+EP  - 136977
+PY  - 2023
+DO  - 10.1109/ACCESS.2023.3338705
+ER  - 
+
+TY  - JOUR
+AU  - Esmeli, R.
+AU  - Abdullahi, H.
+AU  - Bader-El-Den, M.
+AU  - Can, A. S.
+TI  - Session context data integration to address the cold start problem in e-commerce recommender systems
+JO  - Decis. Support Syst.
+VL  - 187
+SP  - 114339
+PY  - 2024
+DO  - 10.1016/j.dss.2024.114339
+ER  - 
+
+TY  - JOUR
+AU  - Patro, S. G. K.
+AU  - Mishra, B. K.
+AU  - Panda, S. K.
+AU  - Hota, A.
+AU  - Kumar, R.
+AU  - Lyu, S.
+AU  - Taniar, D.
+TI  - A conscious cross-breed recommendation approach confining cold-start in electronic commerce systems
+JO  - IEEE Access
+VL  - 11
+SP  - 82857
+EP  - 82870
+PY  - 2023
+DO  - 10.1109/ACCESS.2023.3274844
+ER  - 
+
+TY  - JOUR
+AU  - Wang, C.
+AU  - Zhu, J.
+AU  - Li, A.
+AU  - Li, Z.
+AU  - Wang, Y.
+TI  - Dual-channel representation consistent recommender for session-based new item recommendation
+JO  - Expert Syst. Appl.
+VL  - 249
+SP  - 123681
+PY  - 2024
+DO  - 10.1016/j.eswa.2024.123681
+ER  - 
+
+TY  - JOUR
+AU  - Guan, R.
+AU  - Pang, H.
+AU  - Giunchiglia, F.
+AU  - Liang, Y.
+AU  - Feng, X.
+TI  - Cross-domain meta-learner for cold-start recommendation
+JO  - IEEE Trans. Knowl. Data Eng.
+PY  - 2023
+DO  - 10.1109/TKDE.2022.3208005
+ER  - 
+
+TY  - JOUR
+AU  - Du, Y.
+AU  - Zhu, X.
+AU  - Chen, L.
+AU  - Fang, Z.
+AU  - Gao, Y.
+TI  - MetaKG: Meta-learning on knowledge graph for cold-start recommendation
+JO  - IEEE Trans. Knowl. Data Eng.
+VL  - 35
+IS  - 10
+SP  - 9850
+EP  - 9863
+PY  - 2023
+DO  - 10.1109/TKDE.2022.3168775
+ER  - 
+
+TY  - JOUR
+AU  - Biswas, P. K.
+AU  - Liu, S.
+TI  - A hybrid recommender system for recommending smartphones to prospective customers
+JO  - Expert Syst. Appl.
+VL  - 208
+SP  - 118058
+PY  - 2022
+DO  - 10.1016/j.eswa.2022.118058
+ER  - 
+
+TY  - JOUR
+AU  - Gaiger, K.
+AU  - Barkan, O.
+AU  - Tsipory-Samuel, S.
+AU  - Koenigstein, N.
+TI  - Not all memories created equal: Dynamic user representations for collaborative filtering
+JO  - IEEE Access
+VL  - 11
+SP  - 34746
+EP  - 34763
+PY  - 2023
+DO  - 10.1109/ACCESS.2023.3263931
+ER  - 
+
+TY  - JOUR
+AU  - Zawia, J. M.
+AU  - Ismail, M. A.
+AU  - Imran, M.
+AU  - Hanggara, B. T.
+AU  - Kurnianingtyas, D.
+AU  - Asna, S.
+AU  - Minh, Q. T.
+TI  - Comprehensive review of meta-learning methods for cold-start issue in recommendation systems
+JO  - IEEE Access
+VL  - 13
+SP  - 24622
+EP  - 24641
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3536025
+ER  - 
+
+TY  - JOUR
+AU  - Chaudhari, A.
+AU  - Seddig, A. A. H.
+AU  - Sarlan, A.
+AU  - Raut, R.
+TI  - A hybrid recommendation system: A review
+JO  - IEEE Access
+VL  - 12
+SP  - 157107
+EP  - 157126
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3480693
+ER  - 
+
+TY  - DATA
+AU  - Zykov, R.
+AU  - Retail Rocket
+TI  - Retailrocket recommender system dataset
+PB  - Kaggle
+UR  - https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset
+N1  - Lisensi CC BY-NC-SA 4.0. Tahun terbit dan tanggal akses perlu diisi.
+ER  - 
+
+TY  - JOUR
+AU  - Han, H.
+AU  - Liang, Y.
+AU  - Bella, G.
+AU  - Giunchiglia, F.
+AU  - Li, D.
+TI  - LFDNN: A novel hybrid recommendation model based on DeepFM and LightGBM
+JO  - Entropy
+VL  - 25
+IS  - 4
+SP  - 638
+PY  - 2023
+DO  - 10.3390/e25040638
+ER  - 
+
+TY  - JOUR
+AU  - Govea, J.
+AU  - Gutierrez, R.
+AU  - Villegas-Ch, W.
+TI  - Transparency and precision in the age of AI: Evaluation of explainability-enhanced recommendation systems
+JO  - Front. Artif. Intell.
+VL  - 7
+SP  - 1410790
+PY  - 2024
+DO  - 10.3389/frai.2024.1410790
+ER  - 
+
+TY  - STAT
+AU  - Republik Indonesia
+TI  - Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi
+PY  - 2022
+ER  - 

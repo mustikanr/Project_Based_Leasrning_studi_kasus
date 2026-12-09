@@ -32,3 +32,14 @@ Keluaran besar (`*.csv.gz`) tidak disimpan di sini; notebook membuatnya kembali.
 
 - Seed acak yang dipakai: 42.
 - Notebook 01 membutuhkan RAM sekitar 3 GB.
+
+## Lisensi dan atribusi
+
+- **Dataset:** Retailrocket recommender system dataset (Retail Rocket), tersedia di Kaggle:
+  https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset. Dataset dilisensikan di bawah
+  **CC BY-NC-SA 4.0** (atribusi, nonkomersial, berbagi serupa). Salinan di repositori ini hanya untuk
+  keperluan akademik dan nonkomersial, dan tetap berlisensi sama.
+- **Kode dan notebook** dibuat oleh Nuralifa Rezky Mustika (Magister Sains Data, Universitas Hasanuddin)
+  untuk tugas Project-Based Learning mata kuliah Sains Data Bisnis dan Keuangan.
+- **Artikel:** `Artikel TEKNOSI Mustika.docx` (format jurnal TEKNOSI) dan `Daftar Pustaka Artikel TEKNOSI.ris`
+  (untuk diimpor ke Mendeley) ada di folder `artikel/`.
