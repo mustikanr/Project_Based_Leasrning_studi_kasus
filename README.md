@@ -43,3 +43,4 @@ Keluaran besar (`*.csv.gz`) tidak disimpan di sini; notebook membuatnya kembali.
   untuk tugas Project-Based Learning mata kuliah Sains Data Bisnis dan Keuangan.
 - **Artikel:** `Artikel TEKNOSI Mustika.docx` (format jurnal TEKNOSI) dan `Daftar Pustaka Artikel TEKNOSI.ris`
   (untuk diimpor ke Mendeley) ada di folder `artikel/`.
+- **Lampiran integrasi AI:** `lampiran/Lampiran Integrasi AI.md` (peran AI pada ide, dataset, dan penulisan).
