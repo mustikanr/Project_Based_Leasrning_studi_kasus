@@ -17,9 +17,11 @@ Keluaran besar (`*.csv.gz`) tidak disimpan di sini; notebook membuatnya kembali.
 
 ## Cara menjalankan ulang
 
-1. Unduh dataset **Retailrocket recommender system dataset** (Kaggle) dan letakkan folder
-   `Retailrocket recommender system dataset/` di akar repositori, sejajar dengan folder `coding/`.
-   Dataset tidak disertakan karena ukurannya sekitar 1 GB.
+1. Siapkan dataset **Retailrocket recommender system dataset** (tersedia publik di Kaggle). Dataset ini
+   tidak disertakan di repositori karena ukurannya sekitar 1 GB (berkas terbesar 484 MB, melebihi batas
+   100 MB per berkas GitHub). Penulis memakai salinan lokal di folder proyek. Letakkan folder
+   `Retailrocket recommender system dataset/` (berisi `events.csv`, `category_tree.csv`,
+   `item_properties_part1.csv`, `item_properties_part2.csv`) di akar repositori, sejajar dengan folder `coding/`.
 2. Pasang pustaka: `pip install pandas numpy scipy matplotlib lightgbm jupyter`
 3. Buka dan jalankan notebook **berurutan** (01 → 04) dari folder `coding/`. Setiap notebook memakai
    keluaran notebook sebelumnya di `coding/output/`.
