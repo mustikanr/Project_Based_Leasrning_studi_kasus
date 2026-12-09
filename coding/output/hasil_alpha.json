@@ -1,0 +1,255 @@
+{
+ "alphas": [
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0
+ ],
+ "kurva_ndcg10": {
+  "A": {
+   "1": [
+    0.01157,
+    0.0145,
+    0.0145,
+    0.0145,
+    0.0145,
+    0.01449,
+    0.01296,
+    0.0113,
+    0.01025,
+    0.00923,
+    0.00797
+   ],
+   "2": [
+    0.01387,
+    0.01939,
+    0.01939,
+    0.01939,
+    0.01939,
+    0.01939,
+    0.0181,
+    0.01449,
+    0.01276,
+    0.01169,
+    0.00988
+   ],
+   "3-4": [
+    0.0152,
+    0.02001,
+    0.02001,
+    0.02001,
+    0.01997,
+    0.01998,
+    0.01831,
+    0.01515,
+    0.01235,
+    0.0105,
+    0.00895
+   ],
+   ">=5": [
+    0.01677,
+    0.02065,
+    0.02064,
+    0.02062,
+    0.02102,
+    0.02108,
+    0.02057,
+    0.01773,
+    0.01485,
+    0.01228,
+    0.01077
+   ]
+  },
+  "B": {
+   "1": [
+    0.01019,
+    0.01161,
+    0.01161,
+    0.01161,
+    0.01161,
+    0.0116,
+    0.01013,
+    0.00842,
+    0.00763,
+    0.00689,
+    0.00535
+   ],
+   "2": [
+    0.01182,
+    0.01579,
+    0.01579,
+    0.01579,
+    0.01579,
+    0.01579,
+    0.01475,
+    0.01138,
+    0.01023,
+    0.00961,
+    0.00824
+   ],
+   "3-4": [
+    0.01395,
+    0.01635,
+    0.01635,
+    0.01635,
+    0.01647,
+    0.01646,
+    0.01435,
+    0.0113,
+    0.00879,
+    0.00699,
+    0.0055
+   ],
+   ">=5": [
+    0.0164,
+    0.02256,
+    0.02255,
+    0.02248,
+    0.02292,
+    0.02318,
+    0.02142,
+    0.017,
+    0.01404,
+    0.01115,
+    0.00955
+   ]
+  }
+ },
+ "alpha_dipilih": [
+  {
+   "skenario": "A",
+   "dipilih_dari_lipatan": 0,
+   "dipakai_pada_lipatan": 1,
+   "kelompok": "1",
+   "alpha_grup": 0.1,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "A",
+   "dipilih_dari_lipatan": 0,
+   "dipakai_pada_lipatan": 1,
+   "kelompok": "2",
+   "alpha_grup": 0.1,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "A",
+   "dipilih_dari_lipatan": 0,
+   "dipakai_pada_lipatan": 1,
+   "kelompok": "3-4",
+   "alpha_grup": 0.1,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "A",
+   "dipilih_dari_lipatan": 0,
+   "dipakai_pada_lipatan": 1,
+   "kelompok": ">=5",
+   "alpha_grup": 0.5,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "A",
+   "dipilih_dari_lipatan": 1,
+   "dipakai_pada_lipatan": 0,
+   "kelompok": "1",
+   "alpha_grup": 0.5,
+   "alpha_global": 0.4
+  },
+  {
+   "skenario": "A",
+   "dipilih_dari_lipatan": 1,
+   "dipakai_pada_lipatan": 0,
+   "kelompok": "2",
+   "alpha_grup": 0.1,
+   "alpha_global": 0.4
+  },
+  {
+   "skenario": "A",
+   "dipilih_dari_lipatan": 1,
+   "dipakai_pada_lipatan": 0,
+   "kelompok": "3-4",
+   "alpha_grup": 0.5,
+   "alpha_global": 0.4
+  },
+  {
+   "skenario": "A",
+   "dipilih_dari_lipatan": 1,
+   "dipakai_pada_lipatan": 0,
+   "kelompok": ">=5",
+   "alpha_grup": 0.4,
+   "alpha_global": 0.4
+  },
+  {
+   "skenario": "B",
+   "dipilih_dari_lipatan": 0,
+   "dipakai_pada_lipatan": 1,
+   "kelompok": "1",
+   "alpha_grup": 0.1,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "B",
+   "dipilih_dari_lipatan": 0,
+   "dipakai_pada_lipatan": 1,
+   "kelompok": "2",
+   "alpha_grup": 0.1,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "B",
+   "dipilih_dari_lipatan": 0,
+   "dipakai_pada_lipatan": 1,
+   "kelompok": "3-4",
+   "alpha_grup": 0.1,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "B",
+   "dipilih_dari_lipatan": 0,
+   "dipakai_pada_lipatan": 1,
+   "kelompok": ">=5",
+   "alpha_grup": 0.5,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "B",
+   "dipilih_dari_lipatan": 1,
+   "dipakai_pada_lipatan": 0,
+   "kelompok": "1",
+   "alpha_grup": 0.1,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "B",
+   "dipilih_dari_lipatan": 1,
+   "dipakai_pada_lipatan": 0,
+   "kelompok": "2",
+   "alpha_grup": 0.1,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "B",
+   "dipilih_dari_lipatan": 1,
+   "dipakai_pada_lipatan": 0,
+   "kelompok": "3-4",
+   "alpha_grup": 0.4,
+   "alpha_global": 0.5
+  },
+  {
+   "skenario": "B",
+   "dipilih_dari_lipatan": 1,
+   "dipakai_pada_lipatan": 0,
+   "kelompok": ">=5",
+   "alpha_grup": 0.5,
+   "alpha_global": 0.5
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# Dataset asli (unduh sendiri, lihat README)
+Retailrocket recommender system dataset/
+backup dataset/
+
+# Keluaran besar hasil notebook (dibuat ulang dengan menjalankan notebook)
+coding/output/*.csv.gz
+
+# Lain-lain
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/

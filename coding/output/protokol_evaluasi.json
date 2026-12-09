@@ -1,0 +1,30 @@
+{
+  "target": "semua event pada item baru bagi pengunjung; relevansi bertingkat",
+  "bobot_relevansi": {
+    "view": 1,
+    "addtocart": 3,
+    "transaction": 5
+  },
+  "item_sudah_dilihat": "dikeluarkan dari target dan kandidat",
+  "skenario_A": "semua kandidat",
+  "skenario_B": "kandidat tanpa item berstatus habis",
+  "kandidat": "item di data latih atau item katalog berkategori sebelum batas waktu",
+  "kelompok_riwayat": [
+    "0 (baru)",
+    "1",
+    "2",
+    "3-4",
+    ">=5"
+  ],
+  "pengunjung_ekstrem": "> 47 event di data latih; dikeluarkan dari evaluasi, tetap di data latih",
+  "sampel_kelompok_baru": {
+    "ukuran": 20000,
+    "seed": 42
+  },
+  "metrik": [
+    "Precision@10",
+    "NDCG@10 (bertingkat)",
+    "Recall@10 dibanding batas atas",
+    "Coverage"
+  ]
+}
